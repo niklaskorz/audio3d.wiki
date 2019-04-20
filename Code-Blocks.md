@@ -19,7 +19,7 @@ The types of these parameters offer a set of useful methods and properties.
   - `id`: The audio id to be played instead of the game object's current audio. You can find the id associated with an audio file in the audio library (View > Audio Library).
   - `loop`: Whether the audio should be played endlessly (optional, defaults to `false`)
 
-### `Audio3D`
+## `Audio3D`
 
 - `isPlaying: boolean`: Whether the audio object is currently playing
 - `hasStarted: boolean`: Whether the audio object has started playback before
