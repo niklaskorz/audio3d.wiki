@@ -14,6 +14,7 @@ The types of these parameters offer a set of useful methods and properties.
 
 ## `GameObject`
 
+- `interactionType: string`: Can be set to "No interaction" to disable interaction with this object
 - `audio: Audio3D`: The game object's audio object (see `Audio3D` below)
 - `playAudio(id: number, loop: boolean = false)`
   - `id`: The audio id to be played instead of the game object's current audio. You can find the id associated with an audio file in the audio library (View > Audio Library).
